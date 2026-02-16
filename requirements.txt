@@ -1,0 +1,7 @@
+openai-whisper
+sounddevice
+numpy
+scipy
+rich
+click
+python-dotenv
